@@ -1,0 +1,44 @@
+[00:00:00.706] Server  LOG     ✓ Ready in 450ms
+[00:00:03.059] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:07.656] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:07.715] Server  LOG     ✓ Compiled in 453ms
+[00:00:07.849] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:10.560] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:10.627] Server  LOG     ✓ Compiled in 311ms
+[00:00:10.755] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:13.305] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:13.350] Server  LOG     ✓ Compiled in 188ms
+[00:00:13.498] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.381] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:16.422] Server  LOG     ✓ Compiled in 111ms
+[00:00:16.785] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:19.831] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:00:19.881] Server  LOG     ✓ Compiled in 288ms
+[00:00:20.026] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:22.044] Server  LOG     ✓ Compiled in 224ms
+[00:00:45.115] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:02.391] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:03.216] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:32.435] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:39.962] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:00.336] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:52.186] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:52.186] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:52.291] Server  LOG     ✓ Compiled in 349ms
+[00:04:53.031] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:53.286] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:59.096] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:59.101] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:59.248] Server  LOG     ✓ Compiled in 236ms
+[00:04:59.902] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:00.083] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:08.095] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:05:08.224] Server  LOG     ✓ Compiled in 230ms
+[00:05:08.855] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./src/context/CartContext.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:05:10.091] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:10.181] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:15.629] Server  LOG     ✓ Compiled in 233ms
+[00:06:43.109] Server  LOG     ✓ Compiled in 334ms
+[00:06:49.702] Server  LOG     ✓ Compiled in 129ms
+[00:07:16.486] Server  LOG     ✓ Compiled in 232ms
+[00:07:32.866] Server  LOG     ✓ Compiled in 241ms

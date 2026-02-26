@@ -1,0 +1,94 @@
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":3,"firstId":"t2"},"timestamp":1772082420956,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082420956,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":3,"firstId":"t2"},"timestamp":1772082420967,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"products/page.js:handleAddToCart","message":"Add to cart clicked","data":{"productKeys":["id","name","price","description","category","image","status","inStock","pdfFile","purchaseUrl","features"],"id":"t1","name":"Sterimar Nasal Hygiene"},"timestamp":1772082422113,"hypothesisId":"H1"}
+{"sessionId":"771a81","location":"CartContext.js:addToCart","message":"addToCart called","data":{"id":"t1","isEmpty":false,"name":"Sterimar Nasal Hygiene","price":0},"timestamp":1772082422113,"hypothesisId":"H1"}
+{"sessionId":"771a81","location":"CartContext.js:setCartItems updater","message":"cart state updated","data":{"prevLen":3,"nextLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082422114,"hypothesisId":"H5"}
+{"sessionId":"771a81","location":"CartContext.js:setCartItems updater","message":"cart state updated","data":{"prevLen":3,"nextLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082422114,"hypothesisId":"H5"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":3,"firstId":"t2"},"timestamp":1772082422119,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082424012,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082424014,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082498221,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082498221,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":3,"firstId":"t2"},"timestamp":1772082498230,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082498230,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082498230,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082498232,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082498237,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082498242,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":3,"firstId":"t2"},"timestamp":1772082498251,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082499046,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082499047,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":3,"firstId":"t2"},"timestamp":1772082499052,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082499053,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082499054,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082499055,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082499061,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082499063,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":3,"firstId":"t2"},"timestamp":1772082499066,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":0},"timestamp":1772082528288,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":0},"timestamp":1772082528295,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082528289,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082531554,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082531555,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":0},"timestamp":1772082535804,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082535805,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":0},"timestamp":1772082535813,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"products/page.js:handleAddToCart","message":"Add to cart clicked","data":{"productKeys":["id","name","price","description","category","image","status","inStock","pdfFile","purchaseUrl","features"],"id":"t1","name":"Sterimar Nasal Hygiene"},"timestamp":1772082536851,"hypothesisId":"H1"}
+{"sessionId":"771a81","location":"CartContext.js:addToCart","message":"addToCart called","data":{"id":"t1","isEmpty":false,"name":"Sterimar Nasal Hygiene","price":0},"timestamp":1772082536852,"hypothesisId":"H1"}
+{"sessionId":"771a81","location":"CartContext.js:setCartItems updater","message":"cart state updated","data":{"prevLen":0,"nextLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082536852,"hypothesisId":"H5"}
+{"sessionId":"771a81","location":"CartContext.js:setCartItems updater","message":"cart state updated","data":{"prevLen":0,"nextLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082536853,"hypothesisId":"H5"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":1,"firstId":"t1"},"timestamp":1772082536862,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082538397,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082538399,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082542739,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082542741,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082616171,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082616172,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:load effect","message":"loadCart from localStorage","data":{"loadedLen":1,"firstId":"t1"},"timestamp":1772082616179,"hypothesisId":"H2"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082616179,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082616180,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082616181,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082616184,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082616185,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":1,"firstId":"t1"},"timestamp":1772082616194,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082668843,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082668843,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082668849,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082668850,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082668851,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082668856,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082668858,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":3,"firstId":"t2"},"timestamp":1772082668861,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082669067,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082669068,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"save skipped (first run)","data":{"cartItemsLen":0},"timestamp":1772082669108,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082669110,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082669112,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082669121,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082669125,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"CartContext.js:save effect","message":"saving cart to localStorage","data":{"cartItemsLen":1,"firstId":"t1"},"timestamp":1772082669143,"hypothesisId":"H3"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082675712,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082675712,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082675718,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082675719,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082675723,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082675724,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082675946,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082675947,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082675962,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082675964,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082675970,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082675972,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082685903,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082685903,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082685914,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082685915,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082685919,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":3,"firstId":"t2","firstName":"Nasal Drops"},"timestamp":1772082685921,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082686141,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":0},"timestamp":1772082686141,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082686172,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082686175,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082686190,"hypothesisId":"H4"}
+{"sessionId":"771a81","location":"cart/page.js:render","message":"Cart page render","data":{"cartItemsLen":1,"firstId":"t1","firstName":"Sterimar Nasal Hygiene"},"timestamp":1772082686192,"hypothesisId":"H4"}

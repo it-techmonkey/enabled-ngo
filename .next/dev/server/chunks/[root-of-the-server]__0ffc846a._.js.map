@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 58, "column": 0}, "map": {"version":3,"sources":["file:///Users/manas/Documents/Manas/Tech%20Monkey/enabled-ngo/src/app/api/debug-log/route.js"],"sourcesContent":["import { NextResponse } from 'next/server';\nimport fs from 'fs';\nimport path from 'path';\n\nconst LOG_PATH = path.join(process.cwd(), '.cursor', 'debug-771a81.log');\n\nexport async function POST(req) {\n    try {\n        const body = await req.json();\n        const line = JSON.stringify(body) + '\\n';\n        const dir = path.dirname(LOG_PATH);\n        if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });\n        fs.appendFileSync(LOG_PATH, line, 'utf8');\n    } catch (e) {\n        // ignore\n    }\n    return NextResponse.json({ ok: true });\n}\n"],"names":[],"mappings":";;;;AAAA;AACA;AACA;;;;AAEA,MAAM,WAAW,4GAAI,CAAC,IAAI,CAAC,QAAQ,GAAG,IAAI,WAAW;AAE9C,eAAe,KAAK,GAAG;IAC1B,IAAI;QACA,MAAM,OAAO,MAAM,IAAI,IAAI;QAC3B,MAAM,OAAO,KAAK,SAAS,CAAC,QAAQ;QACpC,MAAM,MAAM,4GAAI,CAAC,OAAO,CAAC;QACzB,IAAI,CAAC,wGAAE,CAAC,UAAU,CAAC,MAAM,wGAAE,CAAC,SAAS,CAAC,KAAK;YAAE,WAAW;QAAK;QAC7D,wGAAE,CAAC,cAAc,CAAC,UAAU,MAAM;IACtC,EAAE,OAAO,GAAG;IACR,SAAS;IACb;IACA,OAAO,gJAAY,CAAC,IAAI,CAAC;QAAE,IAAI;IAAK;AACxC"}}]
+}
