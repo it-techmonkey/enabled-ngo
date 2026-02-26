@@ -25,11 +25,11 @@ var _s = __turbopack_context__.k.signature();
 function Navbar() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(42);
-    if ($[0] !== "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af") {
+    if ($[0] !== "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23") {
         for(let $i = 0; $i < 42; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af";
+        $[0] = "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23";
     }
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
@@ -90,7 +90,7 @@ function Navbar() {
     if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/",
-            className: "text-xl font-bold",
+            className: "text-xl font-bold shrink-0",
             children: "Enabled."
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
@@ -175,7 +175,7 @@ function Navbar() {
     if ($[16] !== t8) {
         t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/cart",
-            className: "hover:underline flex items-center gap-1",
+            className: "hover:underline flex items-center gap-1 shrink-0",
             children: [
                 "Cart ",
                 t8
@@ -193,19 +193,33 @@ function Navbar() {
     let t10;
     if ($[18] !== handleSignupLogin || $[19] !== logout || $[20] !== user) {
         t10 = user ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center gap-4",
+            className: "flex items-center gap-2 lg:gap-4 min-w-0 shrink-0",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                     href: "/profile",
-                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-4 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg",
+                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-3 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg min-w-0",
                     children: [
-                        "👤 ",
-                        user.name
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "shrink-0",
+                            children: "👤"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 268
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "truncate max-w-[120px] lg:max-w-[180px]",
+                            children: user.name
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 304
+                        }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 59
+                    columnNumber: 85
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                     onClick: logout,
@@ -214,7 +228,7 @@ function Navbar() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 255
+                    columnNumber: 387
                 }, this)
             ]
         }, void 0, true, {
@@ -228,7 +242,7 @@ function Navbar() {
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
             lineNumber: 125,
-            columnNumber: 358
+            columnNumber: 490
         }, this);
         $[18] = handleSignupLogin;
         $[19] = logout;
@@ -240,7 +254,7 @@ function Navbar() {
     let t11;
     if ($[22] !== t10 || $[23] !== t4 || $[24] !== t9) {
         t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "hidden md:flex gap-6 items-center",
+            className: "hidden md:flex gap-4 lg:gap-6 items-center min-w-0 flex-1 justify-end",
             children: [
                 t4,
                 t5,
@@ -335,7 +349,7 @@ function Navbar() {
     let t14;
     if ($[29] !== t11 || $[30] !== t13) {
         t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center",
+            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center gap-2 min-w-0",
             children: [
                 t3,
                 t11,
@@ -515,7 +529,7 @@ function Navbar() {
     let t16;
     if ($[39] !== t14 || $[40] !== t15) {
         t16 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-            className: "w-full bg-[#F0312F] text-white font-inter shadow-md relative z-50",
+            className: "w-full min-w-0 bg-[#F0312F] text-white font-inter shadow-md relative z-50",
             children: [
                 t14,
                 t15
@@ -562,17 +576,17 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 function Footer() {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "49511060beb2ff6552da850d4e0e35a3eaf86d1276f016c7e28d92783fda048f") {
-        for(let $i = 0; $i < 8; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(14);
+    if ($[0] !== "cde6ec486dd8f7d8742d3e0648808f53c83ea7f53c8e445ca3bb2009e84b76c3") {
+        for(let $i = 0; $i < 14; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "49511060beb2ff6552da850d4e0e35a3eaf86d1276f016c7e28d92783fda048f";
+        $[0] = "cde6ec486dd8f7d8742d3e0648808f53c83ea7f53c8e445ca3bb2009e84b76c3";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
         t0 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-            className: "text-3xl font-bold mb-5",
+            className: "text-2xl sm:text-3xl font-bold mb-5",
             children: "Enabled."
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
@@ -608,9 +622,9 @@ function Footer() {
         t1 = $[2];
     }
     let t2;
-    let t3;
     if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
         t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "min-w-0",
             children: [
                 t0,
                 t1,
@@ -623,119 +637,55 @@ function Footer() {
                             children: "(Co-Founder - Via)"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 28,
-                            columnNumber: 68
+                            lineNumber: 27,
+                            columnNumber: 88
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 28,
-                    columnNumber: 23
+                    lineNumber: 27,
+                    columnNumber: 43
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 28,
+            lineNumber: 27,
             columnNumber: 10
         }, this);
+        $[3] = t2;
+    } else {
+        t2 = $[3];
+    }
+    let t3;
+    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
             className: "font-semibold mb-5",
             children: "Impact Outcomes"
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 29,
+            lineNumber: 34,
             columnNumber: 10
         }, this);
-        $[3] = t2;
         $[4] = t3;
     } else {
-        t2 = $[3];
         t3 = $[4];
     }
     let t4;
     if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-            className: "space-y-2",
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/donation-distribution",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Donation Distribution"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 40
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 36
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/online-support-group",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Online Support Group"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 173
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 169
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/online-webinar-sessions",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Online Webinar Sessions"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 304
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 300
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/patient-consultation-support",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Patient Consultation Support"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 441
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 437
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/patient-journey-documentary",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Patient Journey Documentary"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 588
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 584
-                }, this)
-            ]
-        }, void 0, true, {
+        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/donation-distribution",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Donation Distribution"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 41,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 38,
+            lineNumber: 41,
             columnNumber: 10
         }, this);
         $[5] = t4;
@@ -744,77 +694,20 @@ function Footer() {
     }
     let t5;
     if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            children: [
-                t3,
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "grid grid-cols-2 gap-4 text-sm",
-                    children: [
-                        t4,
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                            className: "space-y-2",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/pediatric-tracheostomy-care-booklet",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Pediatric Tracheostomy Care Booklet"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 101
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 97
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/pro-bono-consulting-project",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Pro Bono Consulting Project"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 262
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 258
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/research",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Research"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 407
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 403
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 45,
-                            columnNumber: 71
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 45,
-                    columnNumber: 19
-                }, this)
-            ]
-        }, void 0, true, {
+        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/online-support-group",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Online Support Group"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 48,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 45,
+            lineNumber: 48,
             columnNumber: 10
         }, this);
         $[6] = t5;
@@ -823,15 +716,191 @@ function Footer() {
     }
     let t6;
     if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
-            className: "bg-[#F0312F] text-white py-10 px-4 sm:px-6 md:px-10 lg:px-20 font-inter -mb-10 mt-auto",
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/online-webinar-sessions",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Online Webinar Sessions"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 55,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 55,
+            columnNumber: 10
+        }, this);
+        $[7] = t6;
+    } else {
+        t6 = $[7];
+    }
+    let t7;
+    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/patient-consultation-support",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Patient Consultation Support"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 62,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 62,
+            columnNumber: 10
+        }, this);
+        $[8] = t7;
+    } else {
+        t7 = $[8];
+    }
+    let t8;
+    if ($[9] === Symbol.for("react.memo_cache_sentinel")) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+            className: "space-y-2 min-w-0",
+            children: [
+                t4,
+                t5,
+                t6,
+                t7,
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "min-w-0 break-words",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                        href: "/patient-journey-documentary",
+                        className: "underline hover:text-gray-200 transition-colors break-words",
+                        children: "Patient Journey Documentary"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Footer.jsx",
+                        lineNumber: 69,
+                        columnNumber: 96
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Footer.jsx",
+                    lineNumber: 69,
+                    columnNumber: 60
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 69,
+            columnNumber: 10
+        }, this);
+        $[9] = t8;
+    } else {
+        t8 = $[9];
+    }
+    let t9;
+    if ($[10] === Symbol.for("react.memo_cache_sentinel")) {
+        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/pediatric-tracheostomy-care-booklet",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Pediatric Tracheostomy Care Booklet"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 76,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 76,
+            columnNumber: 10
+        }, this);
+        $[10] = t9;
+    } else {
+        t9 = $[10];
+    }
+    let t10;
+    if ($[11] === Symbol.for("react.memo_cache_sentinel")) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/pro-bono-consulting-project",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Pro Bono Consulting Project"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 83,
+                columnNumber: 47
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 83,
+            columnNumber: 11
+        }, this);
+        $[11] = t10;
+    } else {
+        t10 = $[11];
+    }
+    let t11;
+    if ($[12] === Symbol.for("react.memo_cache_sentinel")) {
+        t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "min-w-0",
+            children: [
+                t3,
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "grid grid-cols-2 gap-x-4 gap-y-4 text-sm min-w-0",
+                    children: [
+                        t8,
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                            className: "space-y-2 min-w-0",
+                            children: [
+                                t9,
+                                t10,
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                    className: "min-w-0 break-words",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/research",
+                                        className: "underline hover:text-gray-200 transition-colors break-words",
+                                        children: "Research"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Footer.jsx",
+                                        lineNumber: 90,
+                                        columnNumber: 189
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/Footer.jsx",
+                                    lineNumber: 90,
+                                    columnNumber: 153
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/Footer.jsx",
+                            lineNumber: 90,
+                            columnNumber: 110
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/Footer.jsx",
+                    lineNumber: 90,
+                    columnNumber: 40
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 90,
+            columnNumber: 11
+        }, this);
+        $[12] = t11;
+    } else {
+        t11 = $[12];
+    }
+    let t12;
+    if ($[13] === Symbol.for("react.memo_cache_sentinel")) {
+        t12 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
+            className: "bg-[#F0312F] text-white py-10 px-4 sm:px-6 md:px-10 lg:px-20 font-inter -mb-10 mt-auto min-w-0 overflow-hidden",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex flex-col md:flex-row justify-between gap-10",
+                className: "flex flex-col md:flex-row justify-between gap-10 max-w-7xl mx-auto min-w-0",
                 children: [
                     t2,
-                    t5,
+                    t11,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex items-center justify-center",
+                        className: "flex items-center justify-center shrink-0",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                             href: "https://wa.me/6287784629666",
                             target: "_blank",
@@ -840,30 +909,30 @@ function Footer() {
                             children: "Get In Touch"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 52,
-                            columnNumber: 241
+                            lineNumber: 97,
+                            columnNumber: 302
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 52,
-                        columnNumber: 191
+                        lineNumber: 97,
+                        columnNumber: 243
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Footer.jsx",
-                lineNumber: 52,
-                columnNumber: 117
+                lineNumber: 97,
+                columnNumber: 142
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 52,
-            columnNumber: 10
+            lineNumber: 97,
+            columnNumber: 11
         }, this);
-        $[7] = t6;
+        $[13] = t12;
     } else {
-        t6 = $[7];
+        t12 = $[13];
     }
-    return t6;
+    return t12;
 }
 _c = Footer;
 var _c;

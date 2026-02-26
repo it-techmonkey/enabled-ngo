@@ -1,7 +1,11 @@
 {
-  "/api/debug-log/route": "app/api/debug-log/route.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
   "/api/products/route": "app/api/products/route.js",
+  "/be-a-donor/page": "app/be-a-donor/page.js",
+  "/billing/page": "app/billing/page.js",
   "/cart/page": "app/cart/page.js",
+  "/impact-outcomes/page": "app/impact-outcomes/page.js",
+  "/login/page": "app/login/page.js",
   "/page": "app/page.js",
   "/products/page": "app/products/page.js"
 }

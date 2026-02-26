@@ -87,17 +87,17 @@ export default function BillingPage() {
         <div className="font-sans">
             <div className="flex flex-col min-h-screen font-inter">
                 <Navbar />
-                <main className="flex-grow bg-[#fafafa] py-10 px-4">
-                    <div className="max-w-7xl mx-auto">
+                <main className="flex-grow bg-[#fafafa] py-10 px-4 min-w-0 overflow-x-hidden">
+                    <div className="max-w-7xl mx-auto min-w-0">
                         {/* Breadcrumbs */}
-                        <div className="mb-8 text-sm text-gray-500">
+                        <div className="mb-8 text-sm text-gray-500 min-w-0 overflow-hidden break-words">
                             <span className="text-gray-400">Account / My Account / Product / CheckOut / </span>
                             <span className="text-gray-900 font-medium">Billing Details</span>
                         </div>
 
-                        <div className="flex flex-col lg:flex-row gap-12">
+                        <div className="flex flex-col lg:flex-row gap-12 min-w-0">
                             {/* Billing Form */}
-                            <div className="lg:w-1/2">
+                            <div className="lg:w-1/2 min-w-0">
                                 <h2 className="text-3xl font-bold mb-8 text-gray-800">Billing Details</h2>
                                 <form onSubmit={handleSubmit} className="space-y-6">
                                     <div>
@@ -204,15 +204,15 @@ export default function BillingPage() {
                             </div>
 
                             {/* Order Summary (Visual only for now) */}
-                            <div className="lg:w-1/2 flex flex-col justify-center">
-                                <div className="bg-white p-6 sm:p-10 rounded-lg shadow-sm border border-gray-100">
+                            <div className="lg:w-1/2 flex flex-col justify-center min-w-0">
+                                <div className="bg-white p-6 sm:p-10 rounded-lg shadow-sm border border-gray-100 min-w-0">
                                     <h3 className="text-xl font-bold mb-6 text-gray-800">Your Order</h3>
-                                    <div className="space-y-4 max-h-60 overflow-y-auto mb-6 pr-2">
+                                    <div className="space-y-4 max-h-60 overflow-y-auto overflow-x-hidden mb-6 pr-2 min-w-0">
                                         {cartItems.map((item) => (
-                                            <div key={item.id} className="flex justify-between items-center text-sm py-2 border-b border-gray-50">
-                                                <div className="flex items-center gap-3">
-                                                    <span className="w-6 h-6 flex items-center justify-center bg-gray-100 rounded text-[10px] font-bold">{item.quantity}x</span>
-                                                    <span className="text-gray-700 truncate max-w-[150px]">{item.name}</span>
+                                            <div key={item.id} className="flex justify-between items-center text-sm py-2 border-b border-gray-50 gap-2 min-w-0">
+                                                <div className="flex items-center gap-3 min-w-0">
+                                                    <span className="w-6 h-6 shrink-0 flex items-center justify-center bg-gray-100 rounded text-[10px] font-bold">{item.quantity}x</span>
+                                                    <span className="text-gray-700 truncate min-w-0">{item.name}</span>
                                                 </div>
                                                 <span className="font-bold text-gray-900">Rp {((item.price || 0) * (item.quantity || 1)).toLocaleString('id-ID')}</span>
                                             </div>

@@ -11,10 +11,10 @@ export default function HeroSection() {
 
     return (
         <div
-            className={`flex flex-col-reverse lg:flex-row items-center justify-between bg-white px-4 sm:px-6 md:px-10 lg:px-20 lg:min-h-[calc(100vh-235px)] pt-10 transition-all duration-1000 ease-out ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+            className={`flex flex-col-reverse lg:flex-row items-center justify-between bg-white px-4 sm:px-6 md:px-10 lg:px-20 lg:min-h-[calc(100vh-235px)] pt-10 transition-all duration-1000 ease-out min-w-0 overflow-hidden ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
         >
-            <div className="w-full lg:w-1/2 flex justify-center lg:justify-start mb-8 lg:mb-0">
-                <div className="w-full sm:w-[300px] md:w-[360px] lg:w-[600px] pb-10 lg:pb-0 xl:-mb-4">
+            <div className="w-full lg:w-1/2 flex justify-center lg:justify-start mb-8 lg:mb-0 min-w-0">
+                <div className="w-full max-w-full sm:w-[300px] md:w-[360px] lg:w-[600px] pb-10 lg:pb-0 xl:-mb-4 min-w-0">
                     <img
                         alt="Hero Graphic"
                         className="w-full h-auto max-h-[300px] lg:max-h-[800px] object-contain"
@@ -22,7 +22,7 @@ export default function HeroSection() {
                     />
                 </div>
             </div>
-            <div className="lg:w-1/2 text-center lg:text-left mb-8 lg:mb-0">
+            <div className="lg:w-1/2 text-center lg:text-left mb-8 lg:mb-0 min-w-0">
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-red-600">
                     Enabled.
                 </h1>

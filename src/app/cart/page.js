@@ -39,16 +39,16 @@ export default function CartPage() {
     <div className="font-sans">
       <div className="flex flex-col min-h-screen font-inter">
         <Navbar />
-        <main className="flex-grow bg-white">
-          <div className="max-w-7xl mx-auto p-6 sm:p-8 min-h-[calc(100vh-390px)]">
+        <main className="flex-grow bg-white min-w-0 overflow-x-hidden">
+          <div className="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 min-h-[calc(100vh-390px)] min-w-0">
             <div className="mb-4 text-gray-500 text-sm">
               <Link href="/" className="text-gray-400 hover:text-gray-600">Home</Link>
               <span className="mx-2">/</span>
               <span>Cart</span>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-              <div className="lg:col-span-2">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 min-w-0">
+              <div className="lg:col-span-2 min-w-0">
                 {!isHydrated ? (
                   <div className="py-20 text-center bg-white rounded-3xl border border-dashed border-gray-200">
                     <p className="text-gray-400 font-medium">Loading cart...</p>
@@ -66,11 +66,12 @@ export default function CartPage() {
                   </div>
                 ) : (
                   <>
-                    <div className="hidden md:block overflow-x-auto">
-                      <table className="min-w-full border-separate border-spacing-y-4">
+                    {/* Table: visible only on tablet and desktop (768px and up) */}
+                    <div className="hidden min-[768px]:block overflow-x-auto w-full min-w-0" role="region" aria-label="Cart table">
+                      <table className="min-w-full border-separate border-spacing-y-4 w-full">
                         <thead className="bg-[#f4f4f4] text-left">
                           <tr>
-                            <th className="p-4 font-medium text-gray-700">Product</th>
+                            <th className="p-4 font-medium text-gray-700 min-w-0">Product</th>
                             <th className="p-4 font-medium text-gray-700">Price</th>
                             <th className="p-4 font-medium text-gray-700">Quantity</th>
                             <th className="p-4 font-medium text-gray-700">Subtotal</th>
@@ -80,15 +81,15 @@ export default function CartPage() {
                         <tbody>
                           {cartItems.map((item) => (
                             <tr key={item.id} className="bg-white shadow-sm border border-gray-100 rounded-md">
-                              <td className="p-4">
-                                <div className="flex items-center gap-4">
+                              <td className="p-4 min-w-0">
+                                <div className="flex items-center gap-4 min-w-0">
                                   <img
                                     src={item.image || '/Girly.png'}
                                     alt={item.name}
-                                    className="w-16 h-16 object-contain rounded border border-gray-100 bg-gray-50 p-1"
+                                    className="w-16 h-16 shrink-0 object-contain rounded border border-gray-100 bg-gray-50 p-1"
                                     onError={(e) => { e.target.src = '/Girly.png'; }}
                                   />
-                                  <span className="text-sm font-bold text-gray-800">{item.name}</span>
+                                  <span className="text-sm font-bold text-gray-800 truncate min-w-0">{item.name}</span>
                                 </div>
                               </td>
                               <td className="p-4 text-gray-600">{formatCurrency(item.price)}</td>
@@ -130,11 +131,12 @@ export default function CartPage() {
                       </table>
                     </div>
 
-                    <div className="md:hidden space-y-4 mt-4">
+                    {/* Cards: visible only on mobile (below 768px) */}
+                    <div className="block min-[768px]:hidden space-y-4 mt-4 w-full min-w-0" role="region" aria-label="Cart cards">
                       {cartItems.map((item) => (
                         <div
                           key={item.id}
-                          className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex gap-4"
+                          className="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex gap-4 min-w-0"
                         >
                           <div className="w-20 h-20 shrink-0 bg-gray-50 rounded-xl p-2 flex items-center justify-center">
                             <img
@@ -144,9 +146,9 @@ export default function CartPage() {
                               onError={(e) => { e.target.src = '/Girly.png'; }}
                             />
                           </div>
-                          <div className="flex-grow flex flex-col justify-between py-1">
-                            <div className="flex justify-between items-start gap-2">
-                              <h4 className="font-bold text-gray-800 text-sm line-clamp-1">{item.name}</h4>
+                          <div className="flex-grow flex flex-col justify-between py-1 min-w-0">
+                            <div className="flex justify-between items-start gap-2 min-w-0">
+                              <h4 className="font-bold text-gray-800 text-sm line-clamp-1 min-w-0">{item.name}</h4>
                               <button
                                 type="button"
                                 onClick={() => handleRemoveItem(item.id)}
@@ -194,8 +196,8 @@ export default function CartPage() {
               </div>
 
                {isHydrated && hasItems && (
-                <div className="flex flex-col">
-                  <div className="border border-gray-100 rounded-[32px] p-8 w-full bg-[#fafafa] shadow-lg shadow-gray-100">
+                <div className="flex flex-col min-w-0">
+                  <div className="border border-gray-100 rounded-[32px] p-6 sm:p-8 w-full bg-[#fafafa] shadow-lg shadow-gray-100 min-w-0">
                     <h3 className="text-xl font-black mb-8 text-gray-900 uppercase tracking-tight">Cart Total</h3>
                     <div className="space-y-6">
                       <div className="flex justify-between pb-6 border-b border-gray-100">

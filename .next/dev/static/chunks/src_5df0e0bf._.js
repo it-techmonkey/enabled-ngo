@@ -25,11 +25,11 @@ var _s = __turbopack_context__.k.signature();
 function Navbar() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(42);
-    if ($[0] !== "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af") {
+    if ($[0] !== "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23") {
         for(let $i = 0; $i < 42; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af";
+        $[0] = "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23";
     }
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
@@ -90,7 +90,7 @@ function Navbar() {
     if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/",
-            className: "text-xl font-bold",
+            className: "text-xl font-bold shrink-0",
             children: "Enabled."
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
@@ -175,7 +175,7 @@ function Navbar() {
     if ($[16] !== t8) {
         t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/cart",
-            className: "hover:underline flex items-center gap-1",
+            className: "hover:underline flex items-center gap-1 shrink-0",
             children: [
                 "Cart ",
                 t8
@@ -193,19 +193,33 @@ function Navbar() {
     let t10;
     if ($[18] !== handleSignupLogin || $[19] !== logout || $[20] !== user) {
         t10 = user ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center gap-4",
+            className: "flex items-center gap-2 lg:gap-4 min-w-0 shrink-0",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                     href: "/profile",
-                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-4 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg",
+                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-3 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg min-w-0",
                     children: [
-                        "👤 ",
-                        user.name
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "shrink-0",
+                            children: "👤"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 268
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "truncate max-w-[120px] lg:max-w-[180px]",
+                            children: user.name
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 304
+                        }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 59
+                    columnNumber: 85
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                     onClick: logout,
@@ -214,7 +228,7 @@ function Navbar() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 255
+                    columnNumber: 387
                 }, this)
             ]
         }, void 0, true, {
@@ -228,7 +242,7 @@ function Navbar() {
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
             lineNumber: 125,
-            columnNumber: 358
+            columnNumber: 490
         }, this);
         $[18] = handleSignupLogin;
         $[19] = logout;
@@ -240,7 +254,7 @@ function Navbar() {
     let t11;
     if ($[22] !== t10 || $[23] !== t4 || $[24] !== t9) {
         t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "hidden md:flex gap-6 items-center",
+            className: "hidden md:flex gap-4 lg:gap-6 items-center min-w-0 flex-1 justify-end",
             children: [
                 t4,
                 t5,
@@ -335,7 +349,7 @@ function Navbar() {
     let t14;
     if ($[29] !== t11 || $[30] !== t13) {
         t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center",
+            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center gap-2 min-w-0",
             children: [
                 t3,
                 t11,
@@ -515,7 +529,7 @@ function Navbar() {
     let t16;
     if ($[39] !== t14 || $[40] !== t15) {
         t16 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-            className: "w-full bg-[#F0312F] text-white font-inter shadow-md relative z-50",
+            className: "w-full min-w-0 bg-[#F0312F] text-white font-inter shadow-md relative z-50",
             children: [
                 t14,
                 t15
@@ -562,17 +576,17 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 function Footer() {
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "49511060beb2ff6552da850d4e0e35a3eaf86d1276f016c7e28d92783fda048f") {
-        for(let $i = 0; $i < 8; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(14);
+    if ($[0] !== "cde6ec486dd8f7d8742d3e0648808f53c83ea7f53c8e445ca3bb2009e84b76c3") {
+        for(let $i = 0; $i < 14; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "49511060beb2ff6552da850d4e0e35a3eaf86d1276f016c7e28d92783fda048f";
+        $[0] = "cde6ec486dd8f7d8742d3e0648808f53c83ea7f53c8e445ca3bb2009e84b76c3";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
         t0 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-            className: "text-3xl font-bold mb-5",
+            className: "text-2xl sm:text-3xl font-bold mb-5",
             children: "Enabled."
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
@@ -608,9 +622,9 @@ function Footer() {
         t1 = $[2];
     }
     let t2;
-    let t3;
     if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
         t2 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "min-w-0",
             children: [
                 t0,
                 t1,
@@ -623,119 +637,55 @@ function Footer() {
                             children: "(Co-Founder - Via)"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 28,
-                            columnNumber: 68
+                            lineNumber: 27,
+                            columnNumber: 88
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 28,
-                    columnNumber: 23
+                    lineNumber: 27,
+                    columnNumber: 43
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 28,
+            lineNumber: 27,
             columnNumber: 10
         }, this);
+        $[3] = t2;
+    } else {
+        t2 = $[3];
+    }
+    let t3;
+    if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
             className: "font-semibold mb-5",
             children: "Impact Outcomes"
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 29,
+            lineNumber: 34,
             columnNumber: 10
         }, this);
-        $[3] = t2;
         $[4] = t3;
     } else {
-        t2 = $[3];
         t3 = $[4];
     }
     let t4;
     if ($[5] === Symbol.for("react.memo_cache_sentinel")) {
-        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-            className: "space-y-2",
-            children: [
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/donation-distribution",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Donation Distribution"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 40
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 36
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/online-support-group",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Online Support Group"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 173
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 169
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/online-webinar-sessions",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Online Webinar Sessions"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 304
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 300
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/patient-consultation-support",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Patient Consultation Support"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 441
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 437
-                }, this),
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                        href: "/patient-journey-documentary",
-                        className: "underline hover:text-gray-200 transition-colors",
-                        children: "Patient Journey Documentary"
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 38,
-                        columnNumber: 588
-                    }, this)
-                }, void 0, false, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 38,
-                    columnNumber: 584
-                }, this)
-            ]
-        }, void 0, true, {
+        t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/donation-distribution",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Donation Distribution"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 41,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 38,
+            lineNumber: 41,
             columnNumber: 10
         }, this);
         $[5] = t4;
@@ -744,77 +694,20 @@ function Footer() {
     }
     let t5;
     if ($[6] === Symbol.for("react.memo_cache_sentinel")) {
-        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            children: [
-                t3,
-                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "grid grid-cols-2 gap-4 text-sm",
-                    children: [
-                        t4,
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                            className: "space-y-2",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/pediatric-tracheostomy-care-booklet",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Pediatric Tracheostomy Care Booklet"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 101
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 97
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/pro-bono-consulting-project",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Pro Bono Consulting Project"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 262
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 258
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                        href: "/research",
-                                        className: "underline hover:text-gray-200 transition-colors",
-                                        children: "Research"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/Footer.jsx",
-                                        lineNumber: 45,
-                                        columnNumber: 407
-                                    }, this)
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Footer.jsx",
-                                    lineNumber: 45,
-                                    columnNumber: 403
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 45,
-                            columnNumber: 71
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/Footer.jsx",
-                    lineNumber: 45,
-                    columnNumber: 19
-                }, this)
-            ]
-        }, void 0, true, {
+        t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/online-support-group",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Online Support Group"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 48,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 45,
+            lineNumber: 48,
             columnNumber: 10
         }, this);
         $[6] = t5;
@@ -823,15 +716,191 @@ function Footer() {
     }
     let t6;
     if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
-        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
-            className: "bg-[#F0312F] text-white py-10 px-4 sm:px-6 md:px-10 lg:px-20 font-inter -mb-10 mt-auto",
+        t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/online-webinar-sessions",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Online Webinar Sessions"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 55,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 55,
+            columnNumber: 10
+        }, this);
+        $[7] = t6;
+    } else {
+        t6 = $[7];
+    }
+    let t7;
+    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
+        t7 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/patient-consultation-support",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Patient Consultation Support"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 62,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 62,
+            columnNumber: 10
+        }, this);
+        $[8] = t7;
+    } else {
+        t7 = $[8];
+    }
+    let t8;
+    if ($[9] === Symbol.for("react.memo_cache_sentinel")) {
+        t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+            className: "space-y-2 min-w-0",
+            children: [
+                t4,
+                t5,
+                t6,
+                t7,
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "min-w-0 break-words",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                        href: "/patient-journey-documentary",
+                        className: "underline hover:text-gray-200 transition-colors break-words",
+                        children: "Patient Journey Documentary"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/Footer.jsx",
+                        lineNumber: 69,
+                        columnNumber: 96
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Footer.jsx",
+                    lineNumber: 69,
+                    columnNumber: 60
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 69,
+            columnNumber: 10
+        }, this);
+        $[9] = t8;
+    } else {
+        t8 = $[9];
+    }
+    let t9;
+    if ($[10] === Symbol.for("react.memo_cache_sentinel")) {
+        t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/pediatric-tracheostomy-care-booklet",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Pediatric Tracheostomy Care Booklet"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 76,
+                columnNumber: 46
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 76,
+            columnNumber: 10
+        }, this);
+        $[10] = t9;
+    } else {
+        t9 = $[10];
+    }
+    let t10;
+    if ($[11] === Symbol.for("react.memo_cache_sentinel")) {
+        t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+            className: "min-w-0 break-words",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/pro-bono-consulting-project",
+                className: "underline hover:text-gray-200 transition-colors break-words",
+                children: "Pro Bono Consulting Project"
+            }, void 0, false, {
+                fileName: "[project]/src/components/Footer.jsx",
+                lineNumber: 83,
+                columnNumber: 47
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 83,
+            columnNumber: 11
+        }, this);
+        $[11] = t10;
+    } else {
+        t10 = $[11];
+    }
+    let t11;
+    if ($[12] === Symbol.for("react.memo_cache_sentinel")) {
+        t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "min-w-0",
+            children: [
+                t3,
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "grid grid-cols-2 gap-x-4 gap-y-4 text-sm min-w-0",
+                    children: [
+                        t8,
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                            className: "space-y-2 min-w-0",
+                            children: [
+                                t9,
+                                t10,
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                    className: "min-w-0 break-words",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "/research",
+                                        className: "underline hover:text-gray-200 transition-colors break-words",
+                                        children: "Research"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/Footer.jsx",
+                                        lineNumber: 90,
+                                        columnNumber: 189
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/Footer.jsx",
+                                    lineNumber: 90,
+                                    columnNumber: 153
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/Footer.jsx",
+                            lineNumber: 90,
+                            columnNumber: 110
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/Footer.jsx",
+                    lineNumber: 90,
+                    columnNumber: 40
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/components/Footer.jsx",
+            lineNumber: 90,
+            columnNumber: 11
+        }, this);
+        $[12] = t11;
+    } else {
+        t11 = $[12];
+    }
+    let t12;
+    if ($[13] === Symbol.for("react.memo_cache_sentinel")) {
+        t12 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
+            className: "bg-[#F0312F] text-white py-10 px-4 sm:px-6 md:px-10 lg:px-20 font-inter -mb-10 mt-auto min-w-0 overflow-hidden",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex flex-col md:flex-row justify-between gap-10",
+                className: "flex flex-col md:flex-row justify-between gap-10 max-w-7xl mx-auto min-w-0",
                 children: [
                     t2,
-                    t5,
+                    t11,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex items-center justify-center",
+                        className: "flex items-center justify-center shrink-0",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                             href: "https://wa.me/6287784629666",
                             target: "_blank",
@@ -840,30 +909,30 @@ function Footer() {
                             children: "Get In Touch"
                         }, void 0, false, {
                             fileName: "[project]/src/components/Footer.jsx",
-                            lineNumber: 52,
-                            columnNumber: 241
+                            lineNumber: 97,
+                            columnNumber: 302
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/Footer.jsx",
-                        lineNumber: 52,
-                        columnNumber: 191
+                        lineNumber: 97,
+                        columnNumber: 243
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/Footer.jsx",
-                lineNumber: 52,
-                columnNumber: 117
+                lineNumber: 97,
+                columnNumber: 142
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/Footer.jsx",
-            lineNumber: 52,
-            columnNumber: 10
+            lineNumber: 97,
+            columnNumber: 11
         }, this);
-        $[7] = t6;
+        $[13] = t12;
     } else {
-        t6 = $[7];
+        t12 = $[13];
     }
-    return t6;
+    return t12;
 }
 _c = Footer;
 var _c;
@@ -901,47 +970,53 @@ var _s = __turbopack_context__.k.signature();
 ;
 function CartPage() {
     _s();
-    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(28);
-    if ($[0] !== "758d9a2f1da384c391c351aa359df4dd1128c4e236eb36baf500257513d06b4a") {
-        for(let $i = 0; $i < 28; $i += 1){
+    const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(29);
+    if ($[0] !== "2bf6c70d8860a93d387d2dc53aee2f1388c5581ae0b17894f69a92c92bb8c90e") {
+        for(let $i = 0; $i < 29; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "758d9a2f1da384c391c351aa359df4dd1128c4e236eb36baf500257513d06b4a";
+        $[0] = "2bf6c70d8860a93d387d2dc53aee2f1388c5581ae0b17894f69a92c92bb8c90e";
     }
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
     const { user } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$context$2f$AuthContext$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useAuth"])();
     const { cartItems, removeFromCart, updateQuantity, cartTotal } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$context$2f$CartContext$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCart"])();
     const [isHydrated, setIsHydrated] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
-    let t1;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
         t0 = ({
             "CartPage[useEffect()]": ()=>{
                 setIsHydrated(true);
             }
         })["CartPage[useEffect()]"];
-        t1 = [];
         $[1] = t0;
-        $[2] = t1;
     } else {
         t0 = $[1];
-        t1 = $[2];
+    }
+    let t1;
+    if ($[2] !== cartItems) {
+        t1 = [
+            cartItems
+        ];
+        $[2] = cartItems;
+        $[3] = t1;
+    } else {
+        t1 = $[3];
     }
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t0, t1);
     const formatCurrency = _CartPageFormatCurrency;
     let t2;
-    if ($[3] !== removeFromCart) {
+    if ($[4] !== removeFromCart) {
         t2 = ({
             "CartPage[handleRemoveItem]": (id)=>removeFromCart(id)
         })["CartPage[handleRemoveItem]"];
-        $[3] = removeFromCart;
-        $[4] = t2;
+        $[4] = removeFromCart;
+        $[5] = t2;
     } else {
-        t2 = $[4];
+        t2 = $[5];
     }
     const handleRemoveItem = t2;
     let t3;
-    if ($[5] !== updateQuantity) {
+    if ($[6] !== updateQuantity) {
         t3 = ({
             "CartPage[handleUpdateQuantity]": (id_0, currentQty, delta)=>{
                 const newQty = currentQty + delta;
@@ -950,26 +1025,26 @@ function CartPage() {
                 }
             }
         })["CartPage[handleUpdateQuantity]"];
-        $[5] = updateQuantity;
-        $[6] = t3;
+        $[6] = updateQuantity;
+        $[7] = t3;
     } else {
-        t3 = $[6];
+        t3 = $[7];
     }
     const handleUpdateQuantity = t3;
     const hasItems = isHydrated && cartItems.length > 0;
     let t4;
-    if ($[7] === Symbol.for("react.memo_cache_sentinel")) {
+    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
         t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Navbar$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 77,
+            lineNumber: 81,
             columnNumber: 10
         }, this);
-        $[7] = t4;
+        $[8] = t4;
     } else {
-        t4 = $[7];
+        t4 = $[8];
     }
     let t5;
-    if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
+    if ($[9] === Symbol.for("react.memo_cache_sentinel")) {
         t5 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "mb-4 text-gray-500 text-sm",
             children: [
@@ -979,7 +1054,7 @@ function CartPage() {
                     children: "Home"
                 }, void 0, false, {
                     fileName: "[project]/src/app/cart/page.js",
-                    lineNumber: 84,
+                    lineNumber: 88,
                     columnNumber: 54
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -987,30 +1062,30 @@ function CartPage() {
                     children: "/"
                 }, void 0, false, {
                     fileName: "[project]/src/app/cart/page.js",
-                    lineNumber: 84,
+                    lineNumber: 88,
                     columnNumber: 126
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                     children: "Cart"
                 }, void 0, false, {
                     fileName: "[project]/src/app/cart/page.js",
-                    lineNumber: 84,
+                    lineNumber: 88,
                     columnNumber: 157
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 84,
+            lineNumber: 88,
             columnNumber: 10
         }, this);
-        $[8] = t5;
+        $[9] = t5;
     } else {
-        t5 = $[8];
+        t5 = $[9];
     }
     let t6;
-    if ($[9] !== cartItems || $[10] !== handleRemoveItem || $[11] !== handleUpdateQuantity || $[12] !== hasItems || $[13] !== isHydrated || $[14] !== router) {
+    if ($[10] !== cartItems || $[11] !== handleRemoveItem || $[12] !== handleUpdateQuantity || $[13] !== hasItems || $[14] !== isHydrated || $[15] !== router) {
         t6 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "lg:col-span-2",
+            className: "lg:col-span-2 min-w-0",
             children: !isHydrated ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "py-20 text-center bg-white rounded-3xl border border-dashed border-gray-200",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1018,13 +1093,13 @@ function CartPage() {
                     children: "Loading cart..."
                 }, void 0, false, {
                     fileName: "[project]/src/app/cart/page.js",
-                    lineNumber: 91,
-                    columnNumber: 149
+                    lineNumber: 95,
+                    columnNumber: 157
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/cart/page.js",
-                lineNumber: 91,
-                columnNumber: 56
+                lineNumber: 95,
+                columnNumber: 64
             }, this) : !hasItems ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "py-20 text-center bg-white rounded-3xl border border-dashed border-gray-200",
                 children: [
@@ -1033,16 +1108,16 @@ function CartPage() {
                         children: "🛒"
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 91,
-                        columnNumber: 323
+                        lineNumber: 95,
+                        columnNumber: 331
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-gray-500 font-medium mt-4",
                         children: "Your cart is empty."
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 91,
-                        columnNumber: 359
+                        lineNumber: 95,
+                        columnNumber: 367
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                         href: "/products",
@@ -1050,74 +1125,76 @@ function CartPage() {
                         children: "Start Shopping"
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 91,
-                        columnNumber: 428
+                        lineNumber: 95,
+                        columnNumber: 436
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/cart/page.js",
-                lineNumber: 91,
-                columnNumber: 230
+                lineNumber: 95,
+                columnNumber: 238
             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hidden md:block overflow-x-auto",
+                        className: "hidden min-[768px]:block overflow-x-auto w-full min-w-0",
+                        role: "region",
+                        "aria-label": "Cart table",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("table", {
-                            className: "min-w-full border-separate border-spacing-y-4",
+                            className: "min-w-full border-separate border-spacing-y-4 w-full",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("thead", {
                                     className: "bg-[#f4f4f4] text-left",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tr", {
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
-                                                className: "p-4 font-medium text-gray-700",
+                                                className: "p-4 font-medium text-gray-700 min-w-0",
                                                 children: "Product"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 91,
-                                                columnNumber: 760
+                                                lineNumber: 95,
+                                                columnNumber: 837
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 className: "p-4 font-medium text-gray-700",
                                                 children: "Price"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 91,
-                                                columnNumber: 818
+                                                lineNumber: 95,
+                                                columnNumber: 903
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 className: "p-4 font-medium text-gray-700",
                                                 children: "Quantity"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 91,
-                                                columnNumber: 874
+                                                lineNumber: 95,
+                                                columnNumber: 959
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 className: "p-4 font-medium text-gray-700",
                                                 children: "Subtotal"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 91,
-                                                columnNumber: 933
+                                                lineNumber: 95,
+                                                columnNumber: 1018
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("th", {
                                                 className: "p-4"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 91,
-                                                columnNumber: 992
+                                                lineNumber: 95,
+                                                columnNumber: 1077
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 91,
-                                        columnNumber: 756
+                                        lineNumber: 95,
+                                        columnNumber: 833
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/cart/page.js",
-                                    lineNumber: 91,
-                                    columnNumber: 714
+                                    lineNumber: 95,
+                                    columnNumber: 791
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("tbody", {
                                     children: cartItems.map({
@@ -1125,37 +1202,37 @@ function CartPage() {
                                                 className: "bg-white shadow-sm border border-gray-100 rounded-md",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
-                                                        className: "p-4",
+                                                        className: "p-4 min-w-0",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "flex items-center gap-4",
+                                                            className: "flex items-center gap-4 min-w-0",
                                                             children: [
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                                                     src: item.image || "/Girly.png",
                                                                     alt: item.name,
-                                                                    className: "w-16 h-16 object-contain rounded border border-gray-100 bg-gray-50 p-1",
+                                                                    className: "w-16 h-16 shrink-0 object-contain rounded border border-gray-100 bg-gray-50 p-1",
                                                                     onError: _CartPageCartItemsMapImgOnError
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 92,
-                                                                    columnNumber: 198
+                                                                    lineNumber: 96,
+                                                                    columnNumber: 214
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "text-sm font-bold text-gray-800",
+                                                                    className: "text-sm font-bold text-gray-800 truncate min-w-0",
                                                                     children: item.name
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 92,
-                                                                    columnNumber: 379
+                                                                    lineNumber: 96,
+                                                                    columnNumber: 404
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 92,
-                                                            columnNumber: 157
+                                                            lineNumber: 96,
+                                                            columnNumber: 165
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/cart/page.js",
-                                                        lineNumber: 92,
+                                                        lineNumber: 96,
                                                         columnNumber: 137
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1163,8 +1240,8 @@ function CartPage() {
                                                         children: formatCurrency(item.price)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/cart/page.js",
-                                                        lineNumber: 92,
-                                                        columnNumber: 458
+                                                        lineNumber: 96,
+                                                        columnNumber: 500
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                         className: "p-4",
@@ -1180,15 +1257,15 @@ function CartPage() {
                                                                     children: "-"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 92,
-                                                                    columnNumber: 586
+                                                                    lineNumber: 96,
+                                                                    columnNumber: 628
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                     className: "w-4 text-center font-bold",
                                                                     children: item.quantity
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 94,
+                                                                    lineNumber: 98,
                                                                     columnNumber: 196
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1200,26 +1277,26 @@ function CartPage() {
                                                                     children: "+"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 94,
+                                                                    lineNumber: 98,
                                                                     columnNumber: 262
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 92,
-                                                            columnNumber: 545
+                                                            lineNumber: 96,
+                                                            columnNumber: 587
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/cart/page.js",
-                                                        lineNumber: 92,
-                                                        columnNumber: 525
+                                                        lineNumber: 96,
+                                                        columnNumber: 567
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
                                                         className: "p-4 text-[#f0312f] font-bold",
                                                         children: formatCurrency((item.price || 0) * (item.quantity || 1))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/cart/page.js",
-                                                        lineNumber: 96,
+                                                        lineNumber: 100,
                                                         columnNumber: 207
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("td", {
@@ -1234,42 +1311,44 @@ function CartPage() {
                                                             children: "🗑️"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 96,
+                                                            lineNumber: 100,
                                                             columnNumber: 346
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/cart/page.js",
-                                                        lineNumber: 96,
+                                                        lineNumber: 100,
                                                         columnNumber: 315
                                                     }, this)
                                                 ]
                                             }, item.id, true, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 92,
+                                                lineNumber: 96,
                                                 columnNumber: 54
                                             }, this)
                                     }["CartPage[cartItems.map()]"])
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/cart/page.js",
-                                    lineNumber: 91,
-                                    columnNumber: 1027
+                                    lineNumber: 95,
+                                    columnNumber: 1112
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/cart/page.js",
-                            lineNumber: 91,
-                            columnNumber: 649
+                            lineNumber: 95,
+                            columnNumber: 719
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 91,
-                        columnNumber: 600
+                        lineNumber: 95,
+                        columnNumber: 608
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "md:hidden space-y-4 mt-4",
+                        className: "block min-[768px]:hidden space-y-4 mt-4 w-full min-w-0",
+                        role: "region",
+                        "aria-label": "Cart cards",
                         children: cartItems.map({
                             "CartPage[cartItems.map()]": (item_0)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex gap-4",
+                                    className: "bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex gap-4 min-w-0",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "w-20 h-20 shrink-0 bg-gray-50 rounded-xl p-2 flex items-center justify-center",
@@ -1280,27 +1359,27 @@ function CartPage() {
                                                 onError: _CartPageCartItemsMapImgOnError2
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/cart/page.js",
-                                                lineNumber: 100,
-                                                columnNumber: 249
+                                                lineNumber: 104,
+                                                columnNumber: 257
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/cart/page.js",
-                                            lineNumber: 100,
-                                            columnNumber: 154
+                                            lineNumber: 104,
+                                            columnNumber: 162
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "flex-grow flex flex-col justify-between py-1",
+                                            className: "flex-grow flex flex-col justify-between py-1 min-w-0",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "flex justify-between items-start gap-2",
+                                                    className: "flex justify-between items-start gap-2 min-w-0",
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                            className: "font-bold text-gray-800 text-sm line-clamp-1",
+                                                            className: "font-bold text-gray-800 text-sm line-clamp-1 min-w-0",
                                                             children: item_0.name
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 100,
-                                                            columnNumber: 517
+                                                            lineNumber: 104,
+                                                            columnNumber: 541
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                             type: "button",
@@ -1311,14 +1390,14 @@ function CartPage() {
                                                             children: "🗑️"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 100,
-                                                            columnNumber: 596
+                                                            lineNumber: 104,
+                                                            columnNumber: 628
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/cart/page.js",
-                                                    lineNumber: 100,
-                                                    columnNumber: 461
+                                                    lineNumber: 104,
+                                                    columnNumber: 477
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                     className: "flex justify-between items-end",
@@ -1335,7 +1414,7 @@ function CartPage() {
                                                                     children: "-"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 102,
+                                                                    lineNumber: 106,
                                                                     columnNumber: 222
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1343,7 +1422,7 @@ function CartPage() {
                                                                     children: item_0.quantity
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 104,
+                                                                    lineNumber: 108,
                                                                     columnNumber: 187
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1355,13 +1434,13 @@ function CartPage() {
                                                                     children: "+"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/cart/page.js",
-                                                                    lineNumber: 104,
+                                                                    lineNumber: 108,
                                                                     columnNumber: 263
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 102,
+                                                            lineNumber: 106,
                                                             columnNumber: 181
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1369,31 +1448,31 @@ function CartPage() {
                                                             children: formatCurrency((item_0.price || 0) * (item_0.quantity || 1))
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/cart/page.js",
-                                                            lineNumber: 106,
+                                                            lineNumber: 110,
                                                             columnNumber: 193
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/cart/page.js",
-                                                    lineNumber: 102,
+                                                    lineNumber: 106,
                                                     columnNumber: 133
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/cart/page.js",
-                                            lineNumber: 100,
-                                            columnNumber: 399
+                                            lineNumber: 104,
+                                            columnNumber: 407
                                         }, this)
                                     ]
                                 }, item_0.id, true, {
                                     fileName: "[project]/src/app/cart/page.js",
-                                    lineNumber: 100,
+                                    lineNumber: 104,
                                     columnNumber: 52
                                 }, this)
                         }["CartPage[cartItems.map()]"])
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 99,
+                        lineNumber: 103,
                         columnNumber: 69
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1405,40 +1484,40 @@ function CartPage() {
                         children: "← Continue Shopping"
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 107,
+                        lineNumber: 111,
                         columnNumber: 49
                     }, this)
                 ]
             }, void 0, true)
         }, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 91,
+            lineNumber: 95,
             columnNumber: 10
         }, this);
-        $[9] = cartItems;
-        $[10] = handleRemoveItem;
-        $[11] = handleUpdateQuantity;
-        $[12] = hasItems;
-        $[13] = isHydrated;
-        $[14] = router;
-        $[15] = t6;
+        $[10] = cartItems;
+        $[11] = handleRemoveItem;
+        $[12] = handleUpdateQuantity;
+        $[13] = hasItems;
+        $[14] = isHydrated;
+        $[15] = router;
+        $[16] = t6;
     } else {
-        t6 = $[15];
+        t6 = $[16];
     }
     let t7;
-    if ($[16] !== cartTotal || $[17] !== hasItems || $[18] !== isHydrated || $[19] !== router || $[20] !== user) {
+    if ($[17] !== cartTotal || $[18] !== hasItems || $[19] !== isHydrated || $[20] !== router || $[21] !== user) {
         t7 = isHydrated && hasItems && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex flex-col",
+            className: "flex flex-col min-w-0",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "border border-gray-100 rounded-[32px] p-8 w-full bg-[#fafafa] shadow-lg shadow-gray-100",
+                className: "border border-gray-100 rounded-[32px] p-6 sm:p-8 w-full bg-[#fafafa] shadow-lg shadow-gray-100 min-w-0",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                         className: "text-xl font-black mb-8 text-gray-900 uppercase tracking-tight",
                         children: "Cart Total"
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 122,
-                        columnNumber: 172
+                        lineNumber: 126,
+                        columnNumber: 195
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "space-y-6",
@@ -1451,22 +1530,22 @@ function CartPage() {
                                         children: "Subtotal"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 361
+                                        lineNumber: 126,
+                                        columnNumber: 384
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "font-bold text-gray-900",
                                         children: formatCurrency(cartTotal)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 420
+                                        lineNumber: 126,
+                                        columnNumber: 443
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 122,
-                                columnNumber: 293
+                                lineNumber: 126,
+                                columnNumber: 316
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex justify-between pb-6 border-b border-gray-100",
@@ -1476,22 +1555,22 @@ function CartPage() {
                                         children: "Shipping"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 570
+                                        lineNumber: 126,
+                                        columnNumber: 593
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-green-600 font-black uppercase text-xs tracking-widest",
                                         children: "Calculated at Checkout"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 629
+                                        lineNumber: 126,
+                                        columnNumber: 652
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 122,
-                                columnNumber: 502
+                                lineNumber: 126,
+                                columnNumber: 525
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex justify-between text-2xl font-black pt-2",
@@ -1501,28 +1580,28 @@ function CartPage() {
                                         children: "Total"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 805
+                                        lineNumber: 126,
+                                        columnNumber: 828
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-[#f0312f]",
                                         children: formatCurrency(cartTotal)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/cart/page.js",
-                                        lineNumber: 122,
-                                        columnNumber: 849
+                                        lineNumber: 126,
+                                        columnNumber: 872
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 122,
-                                columnNumber: 742
+                                lineNumber: 126,
+                                columnNumber: 765
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 122,
-                        columnNumber: 266
+                        lineNumber: 126,
+                        columnNumber: 289
                     }, this),
                     user ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                         type: "button",
@@ -1533,8 +1612,8 @@ function CartPage() {
                         children: "Proceed to checkout"
                     }, void 0, false, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 122,
-                        columnNumber: 936
+                        lineNumber: 126,
+                        columnNumber: 959
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "mt-10 space-y-4",
                         children: [
@@ -1545,12 +1624,12 @@ function CartPage() {
                                     children: "Please login or signup to continue to checkout"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/cart/page.js",
-                                    lineNumber: 124,
+                                    lineNumber: 128,
                                     columnNumber: 354
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 124,
+                                lineNumber: 128,
                                 columnNumber: 290
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1562,7 +1641,7 @@ function CartPage() {
                                 children: "Login to Checkout"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 124,
+                                lineNumber: 128,
                                 columnNumber: 470
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1574,84 +1653,84 @@ function CartPage() {
                                 children: "Create Account"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/cart/page.js",
-                                lineNumber: 126,
+                                lineNumber: 130,
                                 columnNumber: 248
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 124,
+                        lineNumber: 128,
                         columnNumber: 257
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/cart/page.js",
-                lineNumber: 122,
-                columnNumber: 67
+                lineNumber: 126,
+                columnNumber: 75
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 122,
+            lineNumber: 126,
             columnNumber: 36
         }, this);
-        $[16] = cartTotal;
-        $[17] = hasItems;
-        $[18] = isHydrated;
-        $[19] = router;
-        $[20] = user;
-        $[21] = t7;
+        $[17] = cartTotal;
+        $[18] = hasItems;
+        $[19] = isHydrated;
+        $[20] = router;
+        $[21] = user;
+        $[22] = t7;
     } else {
-        t7 = $[21];
+        t7 = $[22];
     }
     let t8;
-    if ($[22] !== t6 || $[23] !== t7) {
+    if ($[23] !== t6 || $[24] !== t7) {
         t8 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
-            className: "flex-grow bg-white",
+            className: "flex-grow bg-white min-w-0 overflow-x-hidden",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto p-6 sm:p-8 min-h-[calc(100vh-390px)]",
+                className: "max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 min-h-[calc(100vh-390px)] min-w-0",
                 children: [
                     t5,
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 lg:grid-cols-3 gap-8",
+                        className: "grid grid-cols-1 lg:grid-cols-3 gap-8 min-w-0",
                         children: [
                             t6,
                             t7
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/cart/page.js",
-                        lineNumber: 140,
-                        columnNumber: 123
+                        lineNumber: 144,
+                        columnNumber: 164
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/cart/page.js",
-                lineNumber: 140,
-                columnNumber: 47
+                lineNumber: 144,
+                columnNumber: 73
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 140,
+            lineNumber: 144,
             columnNumber: 10
         }, this);
-        $[22] = t6;
-        $[23] = t7;
-        $[24] = t8;
+        $[23] = t6;
+        $[24] = t7;
+        $[25] = t8;
     } else {
-        t8 = $[24];
+        t8 = $[25];
     }
     let t9;
-    if ($[25] === Symbol.for("react.memo_cache_sentinel")) {
+    if ($[26] === Symbol.for("react.memo_cache_sentinel")) {
         t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$Footer$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 149,
+            lineNumber: 153,
             columnNumber: 10
         }, this);
-        $[25] = t9;
+        $[26] = t9;
     } else {
-        t9 = $[25];
+        t9 = $[26];
     }
     let t10;
-    if ($[26] !== t8) {
+    if ($[27] !== t8) {
         t10 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "font-sans",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1663,18 +1742,18 @@ function CartPage() {
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/cart/page.js",
-                lineNumber: 156,
+                lineNumber: 160,
                 columnNumber: 38
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/cart/page.js",
-            lineNumber: 156,
+            lineNumber: 160,
             columnNumber: 11
         }, this);
-        $[26] = t8;
-        $[27] = t10;
+        $[27] = t8;
+        $[28] = t10;
     } else {
-        t10 = $[27];
+        t10 = $[28];
     }
     return t10;
 }

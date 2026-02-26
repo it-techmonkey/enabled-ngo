@@ -34,12 +34,12 @@ export default function Navbar() {
     };
 
     return (
-        <nav className="w-full bg-[#F0312F] text-white font-inter shadow-md relative z-50">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center">
-                <Link href="/" className="text-xl font-bold">
+        <nav className="w-full min-w-0 bg-[#F0312F] text-white font-inter shadow-md relative z-50">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center gap-2 min-w-0">
+                <Link href="/" className="text-xl font-bold shrink-0">
                     Enabled.
                 </Link>
-                <div className="hidden md:flex gap-6 items-center">
+                <div className="hidden md:flex gap-4 lg:gap-6 items-center min-w-0 flex-1 justify-end">
                     <button className="hover:underline" onClick={handleAboutUsClick}>About Us</button>
                     <Link href="/products" className="hover:underline">
                         Impact Shop
@@ -50,13 +50,14 @@ export default function Navbar() {
                     <Link href="/be-a-donor" className="hover:underline">
                         Be a Donor
                     </Link>
-                    <Link href="/cart" className="hover:underline flex items-center gap-1">
+                    <Link href="/cart" className="hover:underline flex items-center gap-1 shrink-0">
                         Cart {cartCount > 0 && <span className="bg-white text-[#F0312F] text-[10px] font-bold px-1.5 py-0.5 rounded-full">{cartCount}</span>}
                     </Link>
                     {user ? (
-                        <div className="flex items-center gap-4">
-                            <Link href="/profile" className="flex items-center gap-2 bg-white text-[#F0312F] px-4 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-                                👤 {user.name}
+                        <div className="flex items-center gap-2 lg:gap-4 min-w-0 shrink-0">
+                            <Link href="/profile" className="flex items-center gap-2 bg-white text-[#F0312F] px-3 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg min-w-0">
+                                <span className="shrink-0">👤</span>
+                                <span className="truncate max-w-[120px] lg:max-w-[180px]">{user.name}</span>
                             </Link>
                             <button onClick={logout} className="text-white hover:underline transition-all">Logout</button>
                         </div>

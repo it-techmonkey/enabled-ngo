@@ -58,8 +58,8 @@ export default function LoginPage() {
     return (
         <div className="flex flex-col min-h-screen font-inter">
             <Navbar />
-            <main className="flex-grow flex justify-center items-center bg-gray-50 py-12 px-4">
-                <div className="w-full max-w-sm p-8 border border-gray-200 rounded-2xl bg-white shadow-sm">
+            <main className="flex-grow flex justify-center items-center bg-gray-50 py-12 px-4 min-w-0 overflow-x-hidden">
+                <div className="w-full max-w-sm min-w-0 p-6 sm:p-8 border border-gray-200 rounded-2xl bg-white shadow-sm">
                     <div className="text-center mb-8">
                         <h1 className="text-3xl font-black text-gray-900">Welcome back</h1>
                         <p className="text-gray-500 text-sm mt-1">Log in to your Enabled account</p>

@@ -21,8 +21,8 @@ export default function ProductsGrid() {
     }, []);
 
     return (
-        <section className="py-16 px-4 sm:px-6 md:px-10 lg:px-20 bg-gray-50">
-            <div className="max-w-7xl mx-auto">
+        <section className="py-16 px-4 sm:px-6 md:px-10 lg:px-20 bg-gray-50 min-w-0 overflow-hidden">
+            <div className="max-w-7xl mx-auto min-w-0">
                 <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6 mb-12">
                     <div>
                         <h2 className="text-3xl font-black text-gray-900 tracking-tight">Available Products</h2>
@@ -51,11 +51,11 @@ export default function ProductsGrid() {
                         <p className="text-gray-400 font-bold">No products currently available.</p>
                     </div>
                 ) : (
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 min-w-0">
                         {products.map((product) => (
                             <div
                                 key={product.id}
-                                className="group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 cursor-pointer"
+                                className="group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 cursor-pointer min-w-0"
                                 onClick={() => {
                                     window.location.href = '/products';
                                 }}

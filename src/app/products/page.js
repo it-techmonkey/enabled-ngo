@@ -86,27 +86,27 @@ export default function ProductsPage() {
         <div
           key={addedToast}
           role="alert"
-          className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] flex items-center gap-2 bg-gray-900 text-white px-5 py-3 rounded-xl shadow-lg border border-white/10"
+          className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[100] flex items-center gap-2 bg-gray-900 text-white px-4 py-3 rounded-xl shadow-lg border border-white/10 max-w-[calc(100vw-2rem)] min-w-0"
         >
           <span className="flex h-6 w-6 items-center justify-center rounded-full bg-green-500 text-white text-sm font-bold">✓</span>
-          <span className="font-semibold">&quot;{addedToast}&quot; added to cart</span>
+          <span className="font-semibold truncate">&quot;{addedToast}&quot; added to cart</span>
         </div>
       )}
       <div className="flex flex-col min-h-screen font-inter">
         <Navbar />
         <main className="flex-grow">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pb-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pb-16 min-w-0">
             {/* Search and Sort Controls */}
-            <div className="mb-6 flex flex-col sm:flex-row gap-4">
+            <div className="mb-6 flex flex-col sm:flex-row gap-4 min-w-0">
               <input
                 placeholder="Search by name, category, or description..."
-                className="flex-1 p-3 border-2 border-red-500 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f0312f] focus:border-[#f0312f] transition-all"
+                className="flex-1 min-w-0 p-3 border-2 border-red-500 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f0312f] focus:border-[#f0312f] transition-all"
                 type="text"
                 value={searchTerm}
                 onChange={handleSearch}
               />
               <select
-                className="p-3 border-2 border-red-500 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f0312f] bg-white hover:border-[#f0312f] transition-all cursor-pointer"
+                className="p-3 border-2 border-red-500 rounded-md focus:outline-none focus:ring-2 focus:ring-[#f0312f] bg-white hover:border-[#f0312f] transition-all cursor-pointer shrink-0 w-full sm:w-auto"
                 value={sortOrder}
                 onChange={handleSort}
               >
@@ -152,11 +152,11 @@ export default function ProductsPage() {
                     <p className="text-gray-500 text-lg">No products found matching &quot;{searchTerm}&quot;</p>
                   </div>
                 ) : (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 min-w-0">
                     {paginatedProducts.map((product, idx) => (
                       <div
                         key={product._id || product.id || idx}
-                        className="group flex flex-col rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 bg-white relative"
+                        className="group flex flex-col rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 bg-white relative min-w-0"
                       >
                         <div className="relative aspect-video overflow-hidden bg-gray-50 flex items-center justify-center p-4">
                           <img
@@ -170,9 +170,9 @@ export default function ProductsPage() {
                             </div>
                           )}
                         </div>
-                        <div className="flex flex-col flex-grow p-4 gap-2">
-                          <div className="flex justify-between items-start gap-2">
-                            <h3 className="font-bold text-gray-800 line-clamp-2 group-hover:text-[#f0312f] transition-colors flex-1">
+                        <div className="flex flex-col flex-grow p-4 gap-2 min-w-0">
+                          <div className="flex justify-between items-start gap-2 min-w-0">
+                            <h3 className="font-bold text-gray-800 line-clamp-2 group-hover:text-[#f0312f] transition-colors flex-1 min-w-0">
                               {product.name || product.title || 'Product'}
                             </h3>
                             {product.category && (

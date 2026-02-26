@@ -25,11 +25,11 @@ var _s = __turbopack_context__.k.signature();
 function Navbar() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(42);
-    if ($[0] !== "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af") {
+    if ($[0] !== "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23") {
         for(let $i = 0; $i < 42; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "dceee8aadb1e9b2294c10beb33d63457bdb01895160136a1b9e0c07eb65506af";
+        $[0] = "0e9ab39e842bd74a0ffde617a89e2939126c1c6dcc931b49df97b83c71062c23";
     }
     const [isOpen, setIsOpen] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRouter"])();
@@ -90,7 +90,7 @@ function Navbar() {
     if ($[8] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/",
-            className: "text-xl font-bold",
+            className: "text-xl font-bold shrink-0",
             children: "Enabled."
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
@@ -175,7 +175,7 @@ function Navbar() {
     if ($[16] !== t8) {
         t9 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
             href: "/cart",
-            className: "hover:underline flex items-center gap-1",
+            className: "hover:underline flex items-center gap-1 shrink-0",
             children: [
                 "Cart ",
                 t8
@@ -193,19 +193,33 @@ function Navbar() {
     let t10;
     if ($[18] !== handleSignupLogin || $[19] !== logout || $[20] !== user) {
         t10 = user ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "flex items-center gap-4",
+            className: "flex items-center gap-2 lg:gap-4 min-w-0 shrink-0",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                     href: "/profile",
-                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-4 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg",
+                    className: "flex items-center gap-2 bg-white text-[#F0312F] px-3 py-2 rounded font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-lg min-w-0",
                     children: [
-                        "👤 ",
-                        user.name
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "shrink-0",
+                            children: "👤"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 268
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "truncate max-w-[120px] lg:max-w-[180px]",
+                            children: user.name
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/Navbar.jsx",
+                            lineNumber: 125,
+                            columnNumber: 304
+                        }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 59
+                    columnNumber: 85
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                     onClick: logout,
@@ -214,7 +228,7 @@ function Navbar() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/Navbar.jsx",
                     lineNumber: 125,
-                    columnNumber: 255
+                    columnNumber: 387
                 }, this)
             ]
         }, void 0, true, {
@@ -228,7 +242,7 @@ function Navbar() {
         }, void 0, false, {
             fileName: "[project]/src/components/Navbar.jsx",
             lineNumber: 125,
-            columnNumber: 358
+            columnNumber: 490
         }, this);
         $[18] = handleSignupLogin;
         $[19] = logout;
@@ -240,7 +254,7 @@ function Navbar() {
     let t11;
     if ($[22] !== t10 || $[23] !== t4 || $[24] !== t9) {
         t11 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "hidden md:flex gap-6 items-center",
+            className: "hidden md:flex gap-4 lg:gap-6 items-center min-w-0 flex-1 justify-end",
             children: [
                 t4,
                 t5,
@@ -335,7 +349,7 @@ function Navbar() {
     let t14;
     if ($[29] !== t11 || $[30] !== t13) {
         t14 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center",
+            className: "max-w-7xl mx-auto px-4 sm:px-6 md:px-10 lg:px-20 py-4 flex justify-between items-center gap-2 min-w-0",
             children: [
                 t3,
                 t11,
@@ -515,7 +529,7 @@ function Navbar() {
     let t16;
     if ($[39] !== t14 || $[40] !== t15) {
         t16 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-            className: "w-full bg-[#F0312F] text-white font-inter shadow-md relative z-50",
+            className: "w-full min-w-0 bg-[#F0312F] text-white font-inter shadow-md relative z-50",
             children: [
                 t14,
                 t15
@@ -566,11 +580,11 @@ var _s = __turbopack_context__.k.signature();
 function HeroSection() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(7);
-    if ($[0] !== "9119a4900412051ed1bdf9302a4ae66f806a202d842e37ab7d6234232487724a") {
+    if ($[0] !== "9d84d21634a5b8968ffe9876604a0f2da96b5b6f43ff8054146beaf7aa46b4b0") {
         for(let $i = 0; $i < 7; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "9119a4900412051ed1bdf9302a4ae66f806a202d842e37ab7d6234232487724a";
+        $[0] = "9d84d21634a5b8968ffe9876604a0f2da96b5b6f43ff8054146beaf7aa46b4b0";
     }
     const [isLoaded, setIsLoaded] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
     let t0;
@@ -589,13 +603,13 @@ function HeroSection() {
         t1 = $[2];
     }
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])(t0, t1);
-    const t2 = `flex flex-col-reverse lg:flex-row items-center justify-between bg-white px-4 sm:px-6 md:px-10 lg:px-20 lg:min-h-[calc(100vh-235px)] pt-10 transition-all duration-1000 ease-out ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`;
+    const t2 = `flex flex-col-reverse lg:flex-row items-center justify-between bg-white px-4 sm:px-6 md:px-10 lg:px-20 lg:min-h-[calc(100vh-235px)] pt-10 transition-all duration-1000 ease-out min-w-0 overflow-hidden ${isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`;
     let t3;
     if ($[3] === Symbol.for("react.memo_cache_sentinel")) {
         t3 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "w-full lg:w-1/2 flex justify-center lg:justify-start mb-8 lg:mb-0",
+            className: "w-full lg:w-1/2 flex justify-center lg:justify-start mb-8 lg:mb-0 min-w-0",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "w-full sm:w-[300px] md:w-[360px] lg:w-[600px] pb-10 lg:pb-0 xl:-mb-4",
+                className: "w-full max-w-full sm:w-[300px] md:w-[360px] lg:w-[600px] pb-10 lg:pb-0 xl:-mb-4 min-w-0",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                     alt: "Hero Graphic",
                     className: "w-full h-auto max-h-[300px] lg:max-h-[800px] object-contain",
@@ -603,12 +617,12 @@ function HeroSection() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/HeroSection.jsx",
                     lineNumber: 33,
-                    columnNumber: 179
+                    columnNumber: 206
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/HeroSection.jsx",
                 lineNumber: 33,
-                columnNumber: 93
+                columnNumber: 101
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/HeroSection.jsx",
@@ -622,7 +636,7 @@ function HeroSection() {
     let t4;
     if ($[4] === Symbol.for("react.memo_cache_sentinel")) {
         t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "lg:w-1/2 text-center lg:text-left mb-8 lg:mb-0",
+            className: "lg:w-1/2 text-center lg:text-left mb-8 lg:mb-0 min-w-0",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                     className: "text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-red-600",
@@ -630,7 +644,7 @@ function HeroSection() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/HeroSection.jsx",
                     lineNumber: 40,
-                    columnNumber: 74
+                    columnNumber: 82
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     className: "text-lg sm:text-xl text-gray-800 mb-4 leading-relaxed font-bold",
@@ -638,7 +652,7 @@ function HeroSection() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/HeroSection.jsx",
                     lineNumber: 40,
-                    columnNumber: 164
+                    columnNumber: 172
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                     className: "text-base text-gray-600",
@@ -646,7 +660,7 @@ function HeroSection() {
                 }, void 0, false, {
                     fileName: "[project]/src/components/HeroSection.jsx",
                     lineNumber: 40,
-                    columnNumber: 347
+                    columnNumber: 355
                 }, this)
             ]
         }, void 0, true, {
@@ -706,11 +720,11 @@ var _s = __turbopack_context__.k.signature();
 function ProductsGrid() {
     _s();
     const $ = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$compiler$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["c"])(8);
-    if ($[0] !== "ae58c7b38cf0ec4873b87623ccb0b2f4ed8f2401acea2ccd3be65d92df8fb4b2") {
+    if ($[0] !== "63691e0b6e94453137e3c1d3a6a6c844a0bfac01ad3fead68063f4a8731198a7") {
         for(let $i = 0; $i < 8; $i += 1){
             $[$i] = Symbol.for("react.memo_cache_sentinel");
         }
-        $[0] = "ae58c7b38cf0ec4873b87623ccb0b2f4ed8f2401acea2ccd3be65d92df8fb4b2";
+        $[0] = "63691e0b6e94453137e3c1d3a6a6c844a0bfac01ad3fead68063f4a8731198a7";
     }
     let t0;
     if ($[1] === Symbol.for("react.memo_cache_sentinel")) {
@@ -798,9 +812,9 @@ function ProductsGrid() {
     let t4;
     if ($[5] !== loading || $[6] !== products) {
         t4 = /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-            className: "py-16 px-4 sm:px-6 md:px-10 lg:px-20 bg-gray-50",
+            className: "py-16 px-4 sm:px-6 md:px-10 lg:px-20 bg-gray-50 min-w-0 overflow-hidden",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "max-w-7xl mx-auto",
+                className: "max-w-7xl mx-auto min-w-0",
                 children: [
                     t3,
                     loading ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -811,7 +825,7 @@ function ProductsGrid() {
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 58,
-                        columnNumber: 129
+                        columnNumber: 161
                     }, this) : products.length === 0 ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "text-center py-20 bg-white rounded-[40px] border border-gray-100",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -820,25 +834,25 @@ function ProductsGrid() {
                         }, void 0, false, {
                             fileName: "[project]/src/components/ProductsGrid.jsx",
                             lineNumber: 58,
-                            columnNumber: 357
+                            columnNumber: 389
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 58,
-                        columnNumber: 275
+                        columnNumber: 307
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+                        className: "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 min-w-0",
                         children: products.map(_ProductsGridProductsMap)
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 58,
-                        columnNumber: 441
+                        columnNumber: 473
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ProductsGrid.jsx",
                 lineNumber: 58,
-                columnNumber: 79
+                columnNumber: 103
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/components/ProductsGrid.jsx",
@@ -857,7 +871,7 @@ _s(ProductsGrid, "p/FOrq4/bxDtApwWYs0wU3Pqs9Q=");
 _c = ProductsGrid;
 function _ProductsGridProductsMap(product) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-        className: "group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 cursor-pointer",
+        className: "group bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100 hover:shadow-xl transition-all duration-300 cursor-pointer min-w-0",
         onClick: _ProductsGridProductsMapDivOnClick,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -871,7 +885,7 @@ function _ProductsGridProductsMap(product) {
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 68,
-                        columnNumber: 294
+                        columnNumber: 302
                     }, this),
                     product.status === "Available" && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute top-4 left-4",
@@ -881,18 +895,18 @@ function _ProductsGridProductsMap(product) {
                         }, void 0, false, {
                             fileName: "[project]/src/components/ProductsGrid.jsx",
                             lineNumber: 68,
-                            columnNumber: 572
+                            columnNumber: 580
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 68,
-                        columnNumber: 533
+                        columnNumber: 541
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ProductsGrid.jsx",
                 lineNumber: 68,
-                columnNumber: 224
+                columnNumber: 232
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "p-6",
@@ -906,7 +920,7 @@ function _ProductsGridProductsMap(product) {
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ProductsGrid.jsx",
                                 lineNumber: 68,
-                                columnNumber: 824
+                                columnNumber: 832
                             }, this),
                             product.category && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "text-[8px] bg-red-50 text-[#f0312f] px-1.5 py-0.5 rounded font-black uppercase shrink-0",
@@ -914,13 +928,13 @@ function _ProductsGridProductsMap(product) {
                             }, void 0, false, {
                                 fileName: "[project]/src/components/ProductsGrid.jsx",
                                 lineNumber: 68,
-                                columnNumber: 958
+                                columnNumber: 966
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 68,
-                        columnNumber: 763
+                        columnNumber: 771
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-[#f0312f] font-black text-lg",
@@ -931,7 +945,7 @@ function _ProductsGridProductsMap(product) {
                     }, void 0, true, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 68,
-                        columnNumber: 1096
+                        columnNumber: 1104
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-[10px] text-gray-400 font-bold mt-2 uppercase tracking-widest",
@@ -939,13 +953,13 @@ function _ProductsGridProductsMap(product) {
                     }, void 0, false, {
                         fileName: "[project]/src/components/ProductsGrid.jsx",
                         lineNumber: 68,
-                        columnNumber: 1199
+                        columnNumber: 1207
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/ProductsGrid.jsx",
                 lineNumber: 68,
-                columnNumber: 742
+                columnNumber: 750
             }, this)
         ]
     }, product.id, true, {
