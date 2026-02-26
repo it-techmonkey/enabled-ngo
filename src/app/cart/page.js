@@ -15,8 +15,9 @@ export default function CartPage() {
   const [isHydrated, setIsHydrated] = useState(false);
 
   useEffect(() => {
+    // Mark as hydrated - this ensures CartContext has had time to load from localStorage
     setIsHydrated(true);
-  }, []);
+  }, [cartItems]);
 
   const formatCurrency = (amount) => {
     return new Intl.NumberFormat('id-ID', {
